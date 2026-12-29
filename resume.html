@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Juee Pathak Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Inter:wght@300..600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F5F0E6;--paper:#FBF9F4;--sand:#E8DFD0;--ink:#292824;--muted:#5F594F;--line:#D9CCB8;--card:#FFFFFF;
+  --teal-ink:#0F748D;--nav:#0F748D;--cta:#0F748D;--on-cta:#FFFFFF;--cta-hover:#0C6277;--chip-bg:#E8DFD0;--chip-fg:#292824;
+  --shadow:0 18px 36px -22px rgba(41,40,36,.4);
+  --f-display:'Bricolage Grotesque','Inter',system-ui,sans-serif;--f-body:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:24px;--sp-6:32px;--sp-7:48px;--radius:12px;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#201E1A;--paper:#181714;--sand:#2A2823;--ink:#F2ECE0;--muted:#B3ACA0;--line:#3D3930;--card:#23211D;--teal-ink:#5BBAD3;--nav:#0B4D5E;--cta:#5BBAD3;--on-cta:#07222B;--cta-hover:#7FD0E4;--chip-bg:#2F3B3F;--chip-fg:#E6F3F6;--shadow:0 18px 36px -22px rgba(0,0,0,.75);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#201E1A;--paper:#181714;--sand:#2A2823;--ink:#F2ECE0;--muted:#B3ACA0;--line:#3D3930;--card:#23211D;--teal-ink:#5BBAD3;--nav:#0B4D5E;--cta:#5BBAD3;--on-cta:#07222B;--cta-hover:#7FD0E4;--chip-bg:#2F3B3F;--chip-fg:#E6F3F6;--shadow:0 18px 36px -22px rgba(0,0,0,.75);color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 var(--f-body);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,dl,dd,dt{margin:0;padding:0}ul{list-style:none}a{color:inherit}
+:focus-visible{outline:2px solid var(--teal-ink);outline-offset:3px;border-radius:4px}
+.bar{position:sticky;top:0;z-index:5;background:var(--nav);color:#fff;padding-top:env(safe-area-inset-top,0px)}
+.bar-in{max-width:820px;margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:var(--sp-3);min-height:60px;padding-block:var(--sp-2);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.back{display:inline-flex;align-items:center;gap:var(--sp-2);min-height:44px;font-size:.9375rem;text-decoration:none;color:#fff}
+.back:hover{text-decoration:underline}
+.dl{display:inline-flex;align-items:center;gap:var(--sp-2);min-height:44px;padding:0 var(--sp-4);border-radius:999px;background:#F5F0E6;color:#292824;font:500 .9375rem/1 var(--f-body);text-decoration:none;transition:transform .2s,background .2s}
+.dl:hover{background:#fff;transform:translateY(-1px)}
+.dl svg,.back svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+main{max-width:820px;margin-inline:auto;padding:var(--sp-6) max(16px,env(safe-area-inset-right,0px)) var(--sp-7) max(16px,env(safe-area-inset-left,0px))}
+.head{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:var(--sp-5);box-shadow:var(--shadow)}
+.head h1{font:500 clamp(2rem,7vw,2.75rem)/1.08 var(--f-display);letter-spacing:-.02em}
+.role{margin-top:var(--sp-1);color:var(--teal-ink);font-weight:500}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:var(--sp-2) var(--sp-5);margin-top:var(--sp-5);padding-top:var(--sp-4);border-top:1px solid var(--line);font-size:.9375rem}
+.contact li{display:flex;align-items:center;gap:var(--sp-3);min-width:0}
+.contact svg{flex:none;width:18px;height:18px;fill:none;stroke:var(--teal-ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.contact a,.contact span{min-height:32px;display:inline-flex;align-items:center;overflow-wrap:anywhere;text-decoration:none}
+.contact a:hover{text-decoration:underline}
+section{margin-top:var(--sp-6)}
+h2{font:500 .8125rem/1.3 var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--teal-ink);margin-bottom:var(--sp-3);display:flex;align-items:center;gap:var(--sp-3)}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.sum{font-size:1.0625rem;line-height:1.7}
+.skills{display:grid;gap:var(--sp-4)}
+.skills dt{font:500 .9375rem/1.3 var(--f-display);margin-bottom:var(--sp-2)}
+.skills dd{display:flex;flex-wrap:wrap;gap:var(--sp-2)}
+.skills dd span{font-size:.8125rem;line-height:1.2;padding:var(--sp-2) var(--sp-3);border-radius:999px;background:var(--chip-bg);color:var(--chip-fg);border:1px solid var(--line)}
+.jobs{display:grid;gap:var(--sp-5)}
+.job{position:relative;padding-left:var(--sp-5);border-left:2px solid var(--line)}
+.job::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--cta);box-shadow:0 0 0 4px var(--bg)}
+.job h3{font:500 1.125rem/1.3 var(--f-display)}
+.job .org{color:var(--ink);font-weight:500}
+.job .when{display:inline-block;margin-top:var(--sp-1);font-size:.875rem;color:var(--muted)}
+.job ul{margin-top:var(--sp-3);display:grid;gap:var(--sp-2)}
+.job li{position:relative;padding-left:var(--sp-4);font-size:.9375rem;line-height:1.6;color:var(--muted)}
+.job li::before{content:"";position:absolute;left:0;top:.7em;width:5px;height:5px;border-radius:50%;background:var(--teal-ink)}
+.cards{display:grid;gap:var(--sp-3)}
+.cards li{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:var(--sp-4) var(--sp-5)}
+.cards b{display:block;font:500 1rem/1.35 var(--f-display)}
+.cards span{display:block;margin-top:2px;font-size:.875rem;color:var(--muted)}
+.cta{margin-top:var(--sp-7);text-align:center}
+.cta a{display:inline-flex;align-items:center;justify-content:center;gap:var(--sp-2);width:100%;max-width:360px;min-height:52px;border-radius:999px;background:var(--cta);color:var(--on-cta);font:500 1rem/1 var(--f-body);text-decoration:none;box-shadow:0 14px 26px -14px rgba(15,116,141,.7)}
+.cta a:hover{background:var(--cta-hover)}
+.cta svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media (min-width:700px){.head{padding:var(--sp-6)}.cards{grid-template-columns:1fr 1fr}.skills{grid-template-columns:1fr 1fr}.skills .wide{grid-column:1/-1}}
+@media print{.bar,.cta{display:none}body{background:#fff;color:#000}.head{box-shadow:none}}
+</style>
+</head>
+<body>
+<header class="bar"><div class="bar-in">
+  <a class="back" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Portfolio</a>
+  <a class="dl" href="Juee-Pathak-Resume.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>PDF <span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">(opens in a new tab)</span></a>
+</div></header>
+<main>
+  <div class="head">
+    <h1>Juee Pathak</h1>
+    <p class="role">UI/UX Designer | Product Designer</p>
+    <ul class="contact">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Pune, Maharashtra</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:jueep1797@gmail.com">jueep1797@gmail.com</a></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><a href="tel:+918983422736">8983422736</a></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><a href="tel:+918788012683">8788012683</a></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><a href="index.html">Portfolio_JueePathak</a></li>
+    </ul>
+  </div>
+
+  <section aria-labelledby="h-sum"><h2 id="h-sum">Professional summary</h2>
+    <p class="sum">UI/UX Designer with 2.5+ years of experience designing user-centered digital products across healthcare platforms, EHR/EMR systems and SaaS applications. Skilled in translating business requirements into user flows, wireframes, interactive prototypes and high-fidelity interfaces. Experienced in end-to-end design ownership, stakeholder collaboration, design systems and AI-assisted product design and prototyping. Combines a foundation in Architecture with strong visual design and problem-solving capabilities to create intuitive digital experiences.</p>
+  </section>
+
+  <section aria-labelledby="h-skills"><h2 id="h-skills">Core skills</h2>
+    <dl class="skills">
+      <div><dt>UX Design</dt><dd><span>User Research</span><span>User Journey Mapping</span><span>User Flows</span><span>Information Architecture</span><span>Wireframing</span><span>Prototyping</span><span>Competitor Analysis</span><span>Heuristic Evaluation</span></dd></div>
+      <div><dt>UI Design</dt><dd><span>Visual Design</span><span>Interaction Design</span><span>Responsive Design</span><span>Design Systems</span><span>Component Libraries</span><span>Auto Layout</span><span>Accessibility (WCAG)</span></dd></div>
+      <div><dt>AI &amp; AI-Assisted Design</dt><dd><span>AI-Assisted Design</span><span>Prompt Engineering</span><span>AI-Powered Prototyping</span><span>Rapid Prototyping</span><span>AI-Assisted Product Development</span></dd></div>
+      <div><dt>Tools</dt><dd><span>Figma</span><span>FigJam</span><span>Figma Make</span><span>Claude</span><span>Lovable</span><span>Adobe XD</span><span>Adobe Photoshop</span></dd></div>
+      <div class="wide"><dt>Collaboration</dt><dd><span>Requirement Gathering</span><span>Stakeholder Communication</span><span>Cross-functional Collaboration</span><span>Design Reviews</span><span>Developer Handoff</span></dd></div>
+    </dl>
+  </section>
+
+  <section aria-labelledby="h-exp"><h2 id="h-exp">Professional experience</h2>
+    <div class="jobs">
+      <article class="job"><h3>UI/UX Designer</h3><p class="org">Thinkitive Technology Inc.</p><span class="when">December 2024 &ndash; Present</span>
+        <ul>
+          <li>Design scalable, user-centered experiences for healthcare EHR/EMR platforms, simplifying complex clinical requirements into intuitive digital workflows.</li>
+          <li>Collaborate with stakeholders to gather requirements and develop user flows, wireframes, interactive prototypes and high-fidelity UI designs.</li>
+          <li>Independently manage design projects end-to-end, from requirement analysis and design exploration to stakeholder reviews and AI-assisted prototyping and developer handoff.</li>
+          <li>Create and maintain reusable UI components and design systems, partnering with cross-functional teams and developers to ensure design consistency and implementation quality.</li>
+        </ul></article>
+      <article class="job"><h3>UI/UX Design Intern</h3><p class="org">Paexskin Solutions Private Limited</p><span class="when">June 2024 &ndash; December 2024</span>
+        <ul>
+          <li>Contributed to software redesigns, improving interface usability, visual consistency and overall user experience through wireframes and intuitive UI design.</li>
+          <li>Created social media and LinkedIn creatives, ensuring consistent visual design and brand communication.</li>
+        </ul></article>
+      <article class="job"><h3>Architect</h3><p class="org">Nest Design Studio</p><span class="when">2022 &ndash; 2024</span>
+        <ul>
+          <li>Contributed to 2+ residential interior projects, a kitchen renovation and residential planning for a two-storey home.</li>
+          <li>Worked on space planning, functional layouts and interior design development.</li>
+        </ul></article>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-edu"><h2 id="h-edu">Education &amp; certification</h2>
+    <ul class="cards">
+      <li><b>Bachelor of Architecture (B.Arch)</b><span>School of Architecture, College of Engineering &amp; Technology, Akola &middot; 2021</span></li>
+      <li><b>UI/UX Design Certification</b><span>Data Council Institute</span></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="h-rec"><h2 id="h-rec">Recognition</h2>
+    <ul class="cards">
+      <li><b>Star Performer of the Year</b><span>Thinkitive Technology Inc. &middot; 2026</span></li>
+      <li><b>Above &amp; Beyond Award</b><span>Thinkitive Technology Inc. &middot; 2025</span></li>
+    </ul>
+  </section>
+
+  <div class="cta"><a href="Juee-Pathak-Resume.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download PDF resume <span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">(opens in a new tab)</span></a></div>
+</main>
+<script>
+try{var t=localStorage.getItem('jp-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}
+</script>
+</body>
+</html>
