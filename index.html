@@ -648,22 +648,14 @@ h1{font-size:clamp(2.75rem,5.8vw,4.6rem);line-height:1.02;margin-bottom:0}
 .nav{transition:box-shadow .3s,transform .4s cubic-bezier(.2,.7,.2,1)}
 .nav.nav-hide{transform:translateY(calc(-100% - 6px))}
 @media (min-width:1000px){
-  .grid{grid-template-columns:repeat(2,1fr)}
-  #cards>.card:first-child{grid-column:1/-1;flex-direction:row}
-  #cards>.card:first-child .thumb{flex:0 0 56%;aspect-ratio:auto;min-height:320px;border-bottom:0;border-right:1px solid var(--line)}
-  #cards>.card:first-child .card-body{padding:var(--sp-8) var(--sp-7);justify-content:center;gap:var(--sp-4)}
-  #cards>.card:first-child h3{font-size:clamp(1.625rem,2.6vw,2.25rem);line-height:1.15}
-  #cards>.card:first-child .card-body>p:not(.meta){font-size:1rem;max-width:34rem}
+  .grid{grid-template-columns:repeat(3,1fr)}
 }
-@media (min-width:641px) and (max-width:999px){.grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:640px){.wk-head{align-items:flex-start}.wk-count{max-width:none}}
 @media (hover:none){.card .go{opacity:1}}
 @media (prefers-reduced-motion:reduce){.vcur{display:none}.thumb img{transition:none}.nav{transition:none}}
 
 /* ---- Polish: longer headline, uncropped lead image, education tile, contact links ---- */
 .hero h1{font-size:clamp(2.375rem,4.5vw,3.625rem);line-height:1.06;text-wrap:wrap}
-#cards>.card:first-child .thumb img{object-position:50% 0;transform:none}
-#cards>.card:first-child:hover .thumb img{transform:scale(1.03)}
 .edu{background:var(--sand);display:flex;flex-direction:column}
 .edu .lab{color:var(--muted)}
 .edu h3{font:500 1rem/1.3 var(--f-display)}
@@ -787,6 +779,23 @@ h1{font-size:clamp(2.75rem,5.8vw,4.6rem);line-height:1.02;margin-bottom:0}
 }
 @keyframes march{to{stroke-dashoffset:-22}}
 ::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+
+/* ---- Selected work: three equal, compact cards ---- */
+#cards{gap:var(--sp-5)}
+#cards .thumb img[src*="health-path"]{object-position:50% 0;transform:none}
+#cards .card:hover .thumb img[src*="health-path"]{transform:scale(1.04)}
+#cards .card-body{padding:var(--sp-5);gap:var(--sp-2)}
+#cards .card-body>p:not(.meta){font-size:.875rem;line-height:1.55}
+#cards .tags{margin-top:var(--sp-1);gap:6px}
+#cards .tags li{font-size:.75rem;padding:6px 10px}
+#cards .case{margin-top:auto;padding-top:var(--sp-2)}
+@media (min-width:600px) and (max-width:999px){
+  #cards{grid-template-columns:1fr;gap:var(--sp-4)}
+  #cards .card{flex-direction:row}
+  #cards .thumb{flex:0 0 42%;aspect-ratio:auto;min-height:210px;border-bottom:0;border-right:1px solid var(--line)}
+  #cards .thumb img,#cards .thumb img[src*="health-path"]{object-position:0 0;transform:none}
+}
+@media (max-width:599px){#cards{grid-template-columns:1fr;gap:var(--sp-4)}}
 </style>
 </head>
 <body>
@@ -889,9 +898,9 @@ h1{font-size:clamp(2.75rem,5.8vw,4.6rem);line-height:1.02;margin-bottom:0}
     <h2>Selected Work</h2></div>
     <p class="wk-count"><b data-count="3">3</b><span>case studies across web apps, mobile apps and dashboards, from requirements to developer handoff.</span></p></div>
     <div class="grid" id="cards">
-      <article class="card card-live"><div class="thumb"><img src="assets/health-path.jpg" alt="Health Path, Your Health Path: the web dashboard on a laptop next to the mobile app on a phone" width="1100" height="703" loading="lazy"><span class="idx" aria-hidden="true">01</span><span class="go" aria-hidden="true"><svg><use href="#arr"/></svg></span></div><div class="card-body"><p class="meta">Mobile / Web application</p><h3>Health Path</h3><p>Turning personal health data into a clear next step. Patients follow guided paths on web and mobile, and staff manage them from an admin portal.</p><ul class="tags"><li>Mobile</li><li>Web</li><li>Admin</li><li>Customer</li></ul><a class="case" href="https://healthpath.netlify.app" target="_blank" rel="noopener">View Case Study <span class="sr">(opens in a new tab)</span><svg><use href="#arr"/></svg></a></div></article>
+      <article class="card card-live"><div class="thumb"><img src="assets/revocycle.jpg" alt="Revocycle revenue management dashboard with task list, claim metrics and a submit claims confirmation" width="1100" height="688" loading="lazy"><span class="idx" aria-hidden="true">01</span><span class="go" aria-hidden="true"><svg><use href="#arr"/></svg></span></div><div class="card-body"><p class="meta">Web application &middot; Revenue management</p><h3>Revocycle</h3><p>Brings claims, denials and daily billing tasks into one workspace, in place of spreadsheets and separate portals.</p><ul class="tags"><li>Web</li><li>Revenue Management</li><li>Dashboard</li></ul><a class="case" href="https://jocular-starlight-7856a8.netlify.app" target="_blank" rel="noopener">View Case Study <span class="sr">(opens in a new tab)</span><svg><use href="#arr"/></svg></a></div></article>
       <article class="card card-live"><div class="thumb"><img src="assets/mindwell.jpg" alt="MindWell case study: Transforming Behavioral Health and Scheduling Workflows, with the appointments and clinical screening screens on tablets" width="1100" height="688" loading="lazy"><span class="idx" aria-hidden="true">02</span><span class="go" aria-hidden="true"><svg><use href="#arr"/></svg></span></div><div class="card-body"><p class="meta">Healthcare SaaS &middot; Web application</p><h3>MindWell</h3><p>One connected workspace for behavioral health teams, covering intake, screening, scheduling and charting.</p><ul class="tags"><li>Web</li><li>Healthcare</li><li>SaaS</li></ul><a class="case" href="https://mindwellcasestudy.netlify.app/" target="_blank" rel="noopener">View Case Study <span class="sr">(opens in a new tab)</span><svg><use href="#arr"/></svg></a></div></article>
-      <article class="card card-live"><div class="thumb"><img src="assets/revocycle.jpg" alt="Revocycle revenue management dashboard with task list, claim metrics and a submit claims confirmation" width="1100" height="688" loading="lazy"><span class="idx" aria-hidden="true">03</span><span class="go" aria-hidden="true"><svg><use href="#arr"/></svg></span></div><div class="card-body"><p class="meta">Web application &middot; Revenue management</p><h3>Revocycle</h3><p>Brings claims, denials and daily billing tasks into one workspace, in place of spreadsheets and separate portals.</p><ul class="tags"><li>Web application</li><li>Revenue Management</li><li>Dashboard</li></ul><a class="case" href="https://jocular-starlight-7856a8.netlify.app" target="_blank" rel="noopener">View Case Study <span class="sr">(opens in a new tab)</span><svg><use href="#arr"/></svg></a></div></article>
+      <article class="card card-live"><div class="thumb"><img src="assets/health-path.jpg" alt="Health Path, Your Health Path: the web dashboard on a laptop next to the mobile app on a phone" width="1100" height="703" loading="lazy"><span class="idx" aria-hidden="true">03</span><span class="go" aria-hidden="true"><svg><use href="#arr"/></svg></span></div><div class="card-body"><p class="meta">Mobile / Web application</p><h3>Health Path</h3><p>Turning personal health data into a clear next step. Patients follow guided paths on web and mobile, and staff manage them from an admin portal.</p><ul class="tags"><li>Mobile</li><li>Web</li><li>Admin</li><li>Customer</li></ul><a class="case" href="https://healthpath.netlify.app" target="_blank" rel="noopener">View Case Study <span class="sr">(opens in a new tab)</span><svg><use href="#arr"/></svg></a></div></article>
       
       
     </div>
@@ -1155,7 +1164,7 @@ h1{font-size:clamp(2.75rem,5.8vw,4.6rem);line-height:1.02;margin-bottom:0}
   rv('.ai-card','rise',110,4);
   if(!reduce){ $$('.ai-card').forEach(function(c){ c.addEventListener('pointermove',function(e){ var r=c.getBoundingClientRect(); c.style.setProperty('--mx',(e.clientX-r.left)+'px'); c.style.setProperty('--my',(e.clientY-r.top)+'px'); }); }); }
   rv('.ai-tool','zoom',60,6);
-  rv('.card','rise',100,2);
+  rv('.card','rise',100,3);
   rv('.step .desc','rise',140);
   rv('.ab > *','rise',90,3);
   /* experience tabs */
